@@ -1,0 +1,19 @@
+### Coding
+- George VI
+
+### Models & Textures
+- George VI
+
+### Translations
+- albertosaurio65 - Spanish
+- VladisCrafter - Russian
+- cewno - Chinese
+
+### Special thanks to
+- K2568
+
+### Other contributions
+- nikorsd
+
+### And thank you to everyone involved in beta-testing.
+_There is so many people, I'm not gonna list everyone. sorry._
