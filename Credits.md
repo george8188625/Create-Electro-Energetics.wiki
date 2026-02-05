@@ -4,6 +4,9 @@
 ### Models & Textures
 - George VI
 
+### Sounds
+- Walk - electric train sounds
+
 ### Translations
 - albertosaurio65 - Spanish
 - VladisCrafter - Russian
