@@ -16,6 +16,7 @@
 - K2568
 
 ### Other contributions
+- cofl
 - nikorsd
 
 ### And thank you to everyone involved in beta-testing.
