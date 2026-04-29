@@ -1,5 +1,6 @@
 ### Coding
 - George VI
+- Matusson
 
 ### Models & Textures
 - George VI
@@ -11,6 +12,7 @@
 - albertosaurio65 - Spanish
 - VladisCrafter - Russian
 - cewno - Chinese
+- FernLeafie - British
 
 ### Special thanks to
 - K2568
