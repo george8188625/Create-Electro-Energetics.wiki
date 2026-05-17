@@ -2,9 +2,6 @@
 ## Overview
 Devices are data structures, that describe the electrical properties of an electric block. They aren't loaded like blocks, they always exist. This makes it possible to use them outside of loaded chunks.
 
-Devices have a data storage object that is serialize-able to an NBT format. There is always only one device instance per type.
-Devices aren't fully limited to only electrical behavior.
-
 ## Example device
 ```java
 public class BuzzerDevice extends SimpleElectricalDevice {
@@ -98,7 +95,6 @@ Base device methods
 - `isValid()` - returns false if the device was removed.
 
 Base device methods from `ElectricalDevice`
-- `isValid()` - Returns false if the device was removed.
 - `showOverheatingParticles(Level level, BlockPos pos)` - Shows smoking particles around the specified pos.
 - `handleTemp(Level level, BlockPos pos, DevicesSavedData deviceSD, float temp, float smokeThreshold, float breakThreshold)` - Handles device explosion and smoking.
 - `updateTemp(float temp, float heat)` - Base temperature computation implementation.
@@ -154,7 +150,7 @@ public static final DeferredHolder<SimulatedDeviceType<?>, SimulatedDeviceType<M
                         new MyDevice(level, pos, sd, type))));
 ```
 
-1. Extend your device class with a `SimpleElectricalDeviceBlock<MyDevice>`
+1. Extend your block class with a `SimpleElectricalDeviceBlock<MyDevice>`
 2. Specify the device type:
 ```java
     @Override
