@@ -13,11 +13,10 @@
 - VladisCrafter - Russian
 - cewno - Chinese
 - FernLeafie - British
-
-### Special thanks to
-- K2568
+- Taylo160 - German
 
 ### Other contributions
+- K2568
 - cofl
 - nikorsd
 
