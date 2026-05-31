@@ -10,7 +10,7 @@
 
 ### Translations
 - albertosaurio65 - Spanish
-- VladisCrafter - Russian
+- VladisCrafter, larry_fishing1999 - Russian
 - cewno - Chinese
 - FernLeafie - British
 - Taylo160 - German
