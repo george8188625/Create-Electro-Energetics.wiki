@@ -19,6 +19,7 @@
 - K2568
 - cofl
 - nikorsd
+- Delta-official
 
 ### And thank you to everyone involved in beta-testing.
 _There is so many people, I'm not gonna list everyone. sorry._
