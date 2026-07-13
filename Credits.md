@@ -18,6 +18,7 @@
 - cewno - Chinese
 - FernLeafie - British
 - Taylo160 - German
+- Bobodc12 - Swedish
 
 ### Other contributions
 - K2568
