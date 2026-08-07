@@ -33,7 +33,7 @@ The frequency of the generator depends on the RPM. The value is `1Hz per 6.4RPM`
 You can nudge the frequency slightly by using an analog input on the sides of your Three Phase Alternator Brush
 
 > [!TIP]
-> Wrench the battery for an ideal 20Hz source
+> Wrench the creative battery for an ideal 20Hz source
 
 ## Synchronization
 
