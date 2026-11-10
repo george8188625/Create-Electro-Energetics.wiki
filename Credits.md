@@ -1,12 +1,4 @@
-### Maintainer
-- George VI
-
-### Coding
-- George VI
-- Matusson
-- xujunhao6082
-
-### Models & Textures
+### Coding, Textures, Maintaining, Design
 - George VI
 
 ### Sounds
@@ -28,6 +20,8 @@
 - Delta-official
 - tarobits
 - ahaququq
+- Matusson
+- xujunhao6082
 
 ### And thank you to everyone involved in beta-testing.
 _There is so many people, I'm not gonna list everyone. sorry._
